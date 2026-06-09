@@ -72,24 +72,6 @@ const projects = [
     year: '2025',
     emoji: '🏭',
   },
-  {
-    name: 'Highway Alignment Project',
-    role: 'Junior Surveyor',
-    description:
-      'Road alignment surveys and leveling for proposed highway corridor. Contour maps and cross-section drawings.',
-    technologies: ['Auto Level', 'GIS', 'AutoCAD'],
-    year: '2024',
-    emoji: '🛣️',
-  },
-  {
-    name: 'Residential Layout Planning',
-    role: 'Survey Assistant',
-    description:
-      'Boundary surveys and topographic mapping for residential development project.',
-    technologies: ['Total Station', 'Drone Survey'],
-    year: '2024',
-    emoji: '🏘️',
-  },
 ];
 
 const education = [
