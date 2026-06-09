@@ -27,7 +27,7 @@ const personalData = {
   name: 'Soumyadip Ruidas',
   role: 'Civil Assistant Surveyor',
   roleDesc: 'Total Station & Auto Level Expert',
-  email: 'soumyaip8122003@gmail.com',
+  email: 'soumyadip8122003@gmail.com',
   phone: '+91 9593329787',
   address: 'Vill: ShyamSundarpur, Po: Daspur, Dist: West Medinipur, West Bengal – 721211',
   dob: '08 December 2003',
